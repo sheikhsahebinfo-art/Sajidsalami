@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spin Game</title>
+  <style>
+    #wheel {
+      width: 200px;
+      height: 200px;
+      border: 5px solid black;
+      border-radius: 50%;
+      margin: 50px auto;
+      transition: 3s;
+    }
+    button {
+      display: block;
+      margin: auto;
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="wheel"></div>
+
+<button onclick="spinWheel()">SPIN</button>
+
+<script>
+function spinWheel() {
+  let wheel = document.getElementById("wheel");
+
+  let randomDegree = 2000 + Math.random() * 1000;
+
+  let finalDegree = randomDegree + 270; // dua position
+
+  wheel.style.transform = `rotate(${finalDegree}deg)`;
+
+  setTimeout(() => {
+    alert("Result: dua 😄");
+  }, 3000);
+}
+</script>
+
+</body>
+</html>
